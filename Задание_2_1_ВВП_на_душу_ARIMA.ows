@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="ЛАБ 6 Задание 2 — ВВП_на_душу: прогноз ARIMA на 3 года" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Файл: ВВП_на_душу" position="(40, 250)" />
+		<node id="1" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Таблица данных" position="(220, 60)" />
+		<node id="2" name="Form Timeseries" qualified_name="orangecontrib.timeseries.widgets.owtabletotimeseries.OWTableToTimeseries" project_name="Orange3-Timeseries" version="" title="Временной ряд" position="(220, 250)" />
+		<node id="3" name="Line Chart" qualified_name="orangecontrib.timeseries.widgets.owlinechart.OWLineChart" project_name="Orange3-Timeseries" version="" title="Линейный график (динамика)" position="(820, 10)" />
+		<node id="4" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Цель: Кыргызстан" position="(420, 120)" />
+		<node id="5" name="ARIMA Model" qualified_name="orangecontrib.timeseries.widgets.owarimamodel.OWARIMAModel" project_name="Orange3-Timeseries" version="" title="ARIMA Кыргызстан" position="(620, 120)" />
+		<node id="6" name="Line Chart" qualified_name="orangecontrib.timeseries.widgets.owlinechart.OWLineChart" project_name="Orange3-Timeseries" version="" title="Прогноз: Кыргызстан" position="(820, 120)" />
+		<node id="7" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Цель: Казахстан" position="(420, 220)" />
+		<node id="8" name="ARIMA Model" qualified_name="orangecontrib.timeseries.widgets.owarimamodel.OWARIMAModel" project_name="Orange3-Timeseries" version="" title="ARIMA Казахстан" position="(620, 220)" />
+		<node id="9" name="Line Chart" qualified_name="orangecontrib.timeseries.widgets.owlinechart.OWLineChart" project_name="Orange3-Timeseries" version="" title="Прогноз: Казахстан" position="(820, 220)" />
+		<node id="10" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Цель: Таджикистан" position="(420, 320)" />
+		<node id="11" name="ARIMA Model" qualified_name="orangecontrib.timeseries.widgets.owarimamodel.OWARIMAModel" project_name="Orange3-Timeseries" version="" title="ARIMA Таджикистан" position="(620, 320)" />
+		<node id="12" name="Line Chart" qualified_name="orangecontrib.timeseries.widgets.owlinechart.OWLineChart" project_name="Orange3-Timeseries" version="" title="Прогноз: Таджикистан" position="(820, 320)" />
+		<node id="13" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Цель: Туркменистан" position="(420, 420)" />
+		<node id="14" name="ARIMA Model" qualified_name="orangecontrib.timeseries.widgets.owarimamodel.OWARIMAModel" project_name="Orange3-Timeseries" version="" title="ARIMA Туркменистан" position="(620, 420)" />
+		<node id="15" name="Line Chart" qualified_name="orangecontrib.timeseries.widgets.owlinechart.OWLineChart" project_name="Orange3-Timeseries" version="" title="Прогноз: Туркменистан" position="(820, 420)" />
+		<node id="16" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Цель: Узбекистан" position="(420, 520)" />
+		<node id="17" name="ARIMA Model" qualified_name="orangecontrib.timeseries.widgets.owarimamodel.OWARIMAModel" project_name="Orange3-Timeseries" version="" title="ARIMA Узбекистан" position="(620, 520)" />
+		<node id="18" name="Line Chart" qualified_name="orangecontrib.timeseries.widgets.owlinechart.OWLineChart" project_name="Orange3-Timeseries" version="" title="Прогноз: Узбекистан" position="(820, 520)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="0" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="2" source_node_id="2" sink_node_id="3" source_channel="Time series" sink_channel="Time series" enabled="true" source_channel_id="time_series" sink_channel_id="time_series" />
+		<link id="3" source_node_id="2" sink_node_id="4" source_channel="Time series" sink_channel="Data" enabled="true" source_channel_id="time_series" sink_channel_id="data" />
+		<link id="4" source_node_id="4" sink_node_id="5" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="5" source_node_id="4" sink_node_id="6" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="6" source_node_id="5" sink_node_id="6" source_channel="Forecast" sink_channel="Forecast" enabled="true" source_channel_id="forecast" sink_channel_id="forecast" />
+		<link id="7" source_node_id="2" sink_node_id="7" source_channel="Time series" sink_channel="Data" enabled="true" source_channel_id="time_series" sink_channel_id="data" />
+		<link id="8" source_node_id="7" sink_node_id="8" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="9" source_node_id="7" sink_node_id="9" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="10" source_node_id="8" sink_node_id="9" source_channel="Forecast" sink_channel="Forecast" enabled="true" source_channel_id="forecast" sink_channel_id="forecast" />
+		<link id="11" source_node_id="2" sink_node_id="10" source_channel="Time series" sink_channel="Data" enabled="true" source_channel_id="time_series" sink_channel_id="data" />
+		<link id="12" source_node_id="10" sink_node_id="11" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="13" source_node_id="10" sink_node_id="12" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="14" source_node_id="11" sink_node_id="12" source_channel="Forecast" sink_channel="Forecast" enabled="true" source_channel_id="forecast" sink_channel_id="forecast" />
+		<link id="15" source_node_id="2" sink_node_id="13" source_channel="Time series" sink_channel="Data" enabled="true" source_channel_id="time_series" sink_channel_id="data" />
+		<link id="16" source_node_id="13" sink_node_id="14" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="17" source_node_id="13" sink_node_id="15" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="18" source_node_id="14" sink_node_id="15" source_channel="Forecast" sink_channel="Forecast" enabled="true" source_channel_id="forecast" sink_channel_id="forecast" />
+		<link id="19" source_node_id="2" sink_node_id="16" source_channel="Time series" sink_channel="Data" enabled="true" source_channel_id="time_series" sink_channel_id="data" />
+		<link id="20" source_node_id="16" sink_node_id="17" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="21" source_node_id="16" sink_node_id="18" source_channel="Data" sink_channel="Time series" enabled="true" source_channel_id="data" sink_channel_id="time_series" />
+		<link id="22" source_node_id="17" sink_node_id="18" source_channel="Forecast" sink_channel="Forecast" enabled="true" source_channel_id="forecast" sink_channel_id="forecast" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASVtAMAAAAAAAB9lCiMC2FjdGl2ZV9wYXRolIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFs
+b2dzlIwKUmVjZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSMiS9ob21lL2F0YW1iZWsvV29ya3Nw
+YWNlLzAyX1VOSVZFUlNJVFlfTEFCUy8wNF9OVlNQT18yMDI0L9Cb0JDQkS/Qm9CQ0JEgNi/Ql9Cw
+0LTQsNC90LjQtV8yX9C00LDQvdC90YvQtS/QktCS0J9f0L3QsF/QtNGD0YjRg18yMDEwXzIwMjIu
+dGFilIwGcHJlZml4lIwHYmFzZWRpcpSMB3JlbHBhdGiUjEDQl9Cw0LTQsNC90LjQtV8yX9C00LDQ
+vdC90YvQtS/QktCS0J9f0L3QsF/QtNGD0YjRg18yMDEwXzIwMjIudGFilIwFdGl0bGWUjACUjAVz
+aGVldJRoDowLZmlsZV9mb3JtYXSUTnVijBJjb250cm9sQXJlYVZpc2libGWUiIwLcmVjZW50X3Vy
+bHOUXZSME3NhdmVkV2lkZ2V0R2VvbWV0cnmUTowLc2hlZXRfbmFtZXOUfZSMBnNvdXJjZZRLAIwD
+dXJslGgOjA1kb21haW5fZWRpdG9ylH2UjAtfX3ZlcnNpb25fX5RLAowQY29udGV4dF9zZXR0aW5n
+c5RdlIwVb3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2U
+KIwJdmFyaWFibGVzlF2UaBl9lGglXZQoXZQojAbQk9C+0LSUjBRPcmFuZ2UuZGF0YS52YXJpYWJs
+ZZSMDFRpbWVWYXJpYWJsZZSTlEsAaA6IZV2UKIwU0JrRi9GA0LPRi9C30YHRgtCw0L2UaCuMEkNv
+bnRpbnVvdXNWYXJpYWJsZZSTlEsAaA6IZV2UKIwS0JrQsNC30LDRhdGB0YLQsNC9lGgxSwBoDohl
+XZQojBbQotCw0LTQttC40LrQuNGB0YLQsNC9lGgxSwBoDohlXZQojBjQotGD0YDQutC80LXQvdC4
+0YHRgtCw0L2UaDFLAGgOiGVdlCiMFNCj0LfQsdC10LrQuNGB0YLQsNC9lGgxSwBoDohlZXNoG0sC
+dYwKYXR0cmlidXRlc5QoaCpLBIaUaC9LAoaUaDNLAoaUaDVLAoaUaDdLAoaUaDlLAoaUdJSMBW1l
+dGFzlCmMCmNsYXNzX3ZhcnOUKYwSbW9kaWZpZWRfdmFyaWFibGVzlF2UdWJhdS4=
+</properties>
+		<properties node_id="1" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': None, 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+		<properties node_id="2" format="literal">{'attribute': 'Год', 'autocommit': True, 'controlAreaVisible': True, 'implied_sequence': 0, 'include_extra_part': True, 'savedWidgetGeometry': None, 'start_date': (2000, 1, 1), 'start_time': (0, 0, 0), 'steps': 1, 'unit': 'Seconds', '__version__': 1}</properties>
+		<properties node_id="3" format="pickle">gASVewMAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lE6MC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQuc2V0
+dGluZ3OUjAdDb250ZXh0lJOUKYGUfZSMBnZhbHVlc5R9lCiMBWF0dHJzlF2UKF2UjBRPcmFuZ2Uu
+ZGF0YS52YXJpYWJsZZSMDW1ha2VfdmFyaWFibGWUk5RoEIwSQ29udGludW91c1ZhcmlhYmxllJOU
+TowU0JrRi9GA0LPRi9C30YHRgtCw0L2Uh5RSlH2UKIwFX25hbWWUaBWMDl9jb21wdXRlX3ZhbHVl
+lE6MC3Vua25vd25fc3RylI+UKIwAlE6MAT+UR3/4AAAAAAAAjAEulIwCTkGUjANuYW6UjAF+lJCM
+D3NvdXJjZV92YXJpYWJsZZROjAZzcGFyc2WUiYwKYXR0cmlidXRlc5R9lIwPX21heF9yb3VuZF9k
+aWZmlEc923zf2de9u4wTX251bWJlcl9vZl9kZWNpbWFsc5RLBIwPYWRqdXN0X2RlY2ltYWxzlEsB
+jAtfZm9ybWF0X3N0cpSMBCUuNGaUdWJhXZRoEmgUTowS0JrQsNC30LDRhdGB0YLQsNC9lIeUUpR9
+lChoGWgtaBpOaBtoHGgjTmgkiWglfZRoJ0c923zf2de9u2goSwRoKUsBaCqMBCUuNGaUdWJhXZRo
+EmgUTowW0KLQsNC00LbQuNC60LjRgdGC0LDQvZSHlFKUfZQoaBloNGgaTmgbaBxoI05oJIloJX2U
+aCdHPdt839nXvbtoKEsEaClLAWgqjAQlLjRmlHViYV2UaBJoFE6MGNCi0YPRgNC60LzQtdC90LjR
+gdGC0LDQvZSHlFKUfZQoaBloO2gaTmgbaBxoI05oJIloJX2UaCdHPdt839nXvbtoKEsEaClLAWgq
+jAQlLjRmlHViYV2UaBJoFE6MFNCj0LfQsdC10LrQuNGB0YLQsNC9lIeUUpR9lChoGWhCaBpOaBto
+HGgjTmgkiWglfZRoJ0c923zf2de9u2goSwRoKUsBaCqMBCUuNGaUdWJhZYwIaXNfbG9naXSUXZQo
+iYmJiYlljAlwbG90X3R5cGWUXZQojARsaW5llGhMaExoTGhMZWgDSwJ1c2JhdS4=
+</properties>
+		<properties node_id="4" format="pickle">gASVbQIAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNpZ25v
+cmVfbmV3X2ZlYXR1cmVzlImME3NhdmVkV2lkZ2V0R2VvbWV0cnmUTowSdXNlX2lucHV0X2ZlYXR1
+cmVzlImMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQu
+c2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojBFkb21haW5fcm9sZV9oaW50
+c5R9lCiMEtCa0LDQt9Cw0YXRgdGC0LDQvZRLAoaUjAlhdmFpbGFibGWUSwCGlIwW0KLQsNC00LbQ
+uNC60LjRgdGC0LDQvZRLAoaUaBRLAYaUjBjQotGD0YDQutC80LXQvdC40YHRgtCw0L2USwKGlGgU
+SwKGlIwU0KPQt9Cx0LXQutC40YHRgtCw0L2USwKGlGgUSwOGlIwG0JPQvtC0lEsEhpSMCWF0dHJp
+YnV0ZZRLAIaUjBTQmtGL0YDQs9GL0LfRgdGC0LDQvZRLAoaUjAVjbGFzc5RLAIaUdUr+////hpRo
+BksBdYwKYXR0cmlidXRlc5R9lCiMBtCT0L7QtJRLBIwU0JrRi9GA0LPRi9C30YHRgtCw0L2USwKM
+EtCa0LDQt9Cw0YXRgdGC0LDQvZRLAowW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAowY0KLRg9GA
+0LrQvNC10L3QuNGB0YLQsNC9lEsCjBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAnWMBW1ldGFzlH2U
+dWJhdS4=
+</properties>
+		<properties node_id="5" format="literal">{'autocommit': True, 'controlAreaVisible': True, 'd': 1, 'forecast_confint': 95, 'forecast_steps': 3, 'learner_name': 'ARIMA(1,1,0) Кыргызстан', 'p': 1, 'q': 0, 'savedWidgetGeometry': None, '__version__': 1}</properties>
+		<properties node_id="6" format="pickle">gASVBAIAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lE6MC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQuc2V0
+dGluZ3OUjAdDb250ZXh0lJOUKYGUfZSMBnZhbHVlc5R9lCiMBWF0dHJzlF2UXZSMFE9yYW5nZS5k
+YXRhLnZhcmlhYmxllIwNbWFrZV92YXJpYWJsZZSTlGgQjBJDb250aW51b3VzVmFyaWFibGWUk5RO
+jBTQmtGL0YDQs9GL0LfRgdGC0LDQvZSHlFKUfZQojAVfbmFtZZRoFYwOX2NvbXB1dGVfdmFsdWWU
+TowLdW5rbm93bl9zdHKUj5QojACUTowBP5SMAS6UR3/4AAAAAAAAjAJOQZSMA25hbpSMAX6UkIwP
+c291cmNlX3ZhcmlhYmxllE6MBnNwYXJzZZSJjAphdHRyaWJ1dGVzlH2UjA9fbWF4X3JvdW5kX2Rp
+ZmaURz3bfN/Z1727jBNfbnVtYmVyX29mX2RlY2ltYWxzlEsEjA9hZGp1c3RfZGVjaW1hbHOUSwGM
+C19mb3JtYXRfc3RylIwEJS40ZpR1YmFhjAhpc19sb2dpdJRdlIlhjAlwbG90X3R5cGWUXZSMBGxp
+bmWUYWgDSwJ1c2JhdS4=
+</properties>
+		<properties node_id="7" format="pickle">gASVbQIAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNpZ25v
+cmVfbmV3X2ZlYXR1cmVzlImME3NhdmVkV2lkZ2V0R2VvbWV0cnmUTowSdXNlX2lucHV0X2ZlYXR1
+cmVzlImMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQu
+c2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojBFkb21haW5fcm9sZV9oaW50
+c5R9lCiMFNCa0YvRgNCz0YvQt9GB0YLQsNC9lEsChpSMCWF2YWlsYWJsZZRLAIaUjBbQotCw0LTQ
+ttC40LrQuNGB0YLQsNC9lEsChpRoFEsBhpSMGNCi0YPRgNC60LzQtdC90LjRgdGC0LDQvZRLAoaU
+aBRLAoaUjBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAoaUaBRLA4aUjAbQk9C+0LSUSwSGlIwJYXR0
+cmlidXRllEsAhpSMEtCa0LDQt9Cw0YXRgdGC0LDQvZRLAoaUjAVjbGFzc5RLAIaUdUr+////hpRo
+BksBdYwKYXR0cmlidXRlc5R9lCiMBtCT0L7QtJRLBIwU0JrRi9GA0LPRi9C30YHRgtCw0L2USwKM
+EtCa0LDQt9Cw0YXRgdGC0LDQvZRLAowW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAowY0KLRg9GA
+0LrQvNC10L3QuNGB0YLQsNC9lEsCjBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAnWMBW1ldGFzlH2U
+dWJhdS4=
+</properties>
+		<properties node_id="8" format="literal">{'autocommit': True, 'controlAreaVisible': True, 'd': 1, 'forecast_confint': 95, 'forecast_steps': 3, 'learner_name': 'ARIMA(1,1,0) Казахстан', 'p': 1, 'q': 0, 'savedWidgetGeometry': None, '__version__': 1}</properties>
+		<properties node_id="9" format="pickle">gASVgQIAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lE6MC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UKIwVb3Jhbmdld2lkZ2V0LnNl
+dHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UjAZ2YWx1ZXOUfZQojAVhdHRyc5RdlF2UjBRPcmFuZ2Uu
+ZGF0YS52YXJpYWJsZZSMDW1ha2VfdmFyaWFibGWUk5RoEIwSQ29udGludW91c1ZhcmlhYmxllJOU
+TowS0JrQsNC30LDRhdGB0YLQsNC9lIeUUpR9lCiMBV9uYW1llGgVjA5fY29tcHV0ZV92YWx1ZZRO
+jAt1bmtub3duX3N0cpSPlCiMAJROjAE/lEd/+AAAAAAAAIwBLpSMAk5BlIwDbmFulIwBfpSQjA9z
+b3VyY2VfdmFyaWFibGWUTowGc3BhcnNllImMCmF0dHJpYnV0ZXOUfZSMD19tYXhfcm91bmRfZGlm
+ZpRHPdt839nXvbuME19udW1iZXJfb2ZfZGVjaW1hbHOUSwSMD2FkanVzdF9kZWNpbWFsc5RLAYwL
+X2Zvcm1hdF9zdHKUjAQlLjRmlHViYWGMCGlzX2xvZ2l0lF2UiWGMCXBsb3RfdHlwZZRdlIwEbGlu
+ZZRhaANLAnVzYmgIKYGUfZRoC32UKGgNXZRdlGgSaBROjBTQmtGL0YDQs9GL0LfRgdGC0LDQvZSH
+lFKUfZQoaBloNmgaTmgbaBxoI05oJIloJX2UaCdHPdt839nXvbtoKEsEaClLAWgqjAQlLjRmlHVi
+YWFoLF2UiWFoLl2UaDBhaANLAnVzYmV1Lg==
+</properties>
+		<properties node_id="10" format="pickle">gASVbQIAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNpZ25v
+cmVfbmV3X2ZlYXR1cmVzlImME3NhdmVkV2lkZ2V0R2VvbWV0cnmUTowSdXNlX2lucHV0X2ZlYXR1
+cmVzlImMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQu
+c2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojBFkb21haW5fcm9sZV9oaW50
+c5R9lCiMFNCa0YvRgNCz0YvQt9GB0YLQsNC9lEsChpSMCWF2YWlsYWJsZZRLAIaUjBLQmtCw0LfQ
+sNGF0YHRgtCw0L2USwKGlGgUSwGGlIwY0KLRg9GA0LrQvNC10L3QuNGB0YLQsNC9lEsChpRoFEsC
+hpSMFNCj0LfQsdC10LrQuNGB0YLQsNC9lEsChpRoFEsDhpSMBtCT0L7QtJRLBIaUjAlhdHRyaWJ1
+dGWUSwCGlIwW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAoaUjAVjbGFzc5RLAIaUdUr+////hpRo
+BksBdYwKYXR0cmlidXRlc5R9lCiMBtCT0L7QtJRLBIwU0JrRi9GA0LPRi9C30YHRgtCw0L2USwKM
+EtCa0LDQt9Cw0YXRgdGC0LDQvZRLAowW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAowY0KLRg9GA
+0LrQvNC10L3QuNGB0YLQsNC9lEsCjBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAnWMBW1ldGFzlH2U
+dWJhdS4=
+</properties>
+		<properties node_id="11" format="literal">{'autocommit': True, 'controlAreaVisible': True, 'd': 1, 'forecast_confint': 95, 'forecast_steps': 3, 'learner_name': 'ARIMA(1,1,0) Таджикистан', 'p': 1, 'q': 0, 'savedWidgetGeometry': None, '__version__': 1}</properties>
+		<properties node_id="12" format="pickle">gASVhQIAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lE6MC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UKIwVb3Jhbmdld2lkZ2V0LnNl
+dHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UjAZ2YWx1ZXOUfZQojAVhdHRyc5RdlF2UjBRPcmFuZ2Uu
+ZGF0YS52YXJpYWJsZZSMDW1ha2VfdmFyaWFibGWUk5RoEIwSQ29udGludW91c1ZhcmlhYmxllJOU
+TowW0KLQsNC00LbQuNC60LjRgdGC0LDQvZSHlFKUfZQojAVfbmFtZZRoFYwOX2NvbXB1dGVfdmFs
+dWWUTowLdW5rbm93bl9zdHKUj5QojACUTowBP5SMAS6UR3/4AAAAAAAAjAJOQZSMA25hbpSMAX6U
+kIwPc291cmNlX3ZhcmlhYmxllE6MBnNwYXJzZZSJjAphdHRyaWJ1dGVzlH2UjA9fbWF4X3JvdW5k
+X2RpZmaURz3bfN/Z1727jBNfbnVtYmVyX29mX2RlY2ltYWxzlEsEjA9hZGp1c3RfZGVjaW1hbHOU
+SwGMC19mb3JtYXRfc3RylIwEJS40ZpR1YmFhjAhpc19sb2dpdJRdlIlhjAlwbG90X3R5cGWUXZSM
+BGxpbmWUYWgDSwJ1c2JoCCmBlH2UaAt9lChoDV2UXZRoEmgUTowU0JrRi9GA0LPRi9C30YHRgtCw
+0L2Uh5RSlH2UKGgZaDZoGk5oG2gcaCNOaCSJaCV9lGgnRz3bfN/Z1727aChLBGgpSwFoKowEJS40
+ZpR1YmFhaCxdlIlhaC5dlGgwYWgDSwJ1c2JldS4=
+</properties>
+		<properties node_id="13" format="pickle">gASVbQIAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNpZ25v
+cmVfbmV3X2ZlYXR1cmVzlImME3NhdmVkV2lkZ2V0R2VvbWV0cnmUTowSdXNlX2lucHV0X2ZlYXR1
+cmVzlImMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQu
+c2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojBFkb21haW5fcm9sZV9oaW50
+c5R9lCiMFNCa0YvRgNCz0YvQt9GB0YLQsNC9lEsChpSMCWF2YWlsYWJsZZRLAIaUjBLQmtCw0LfQ
+sNGF0YHRgtCw0L2USwKGlGgUSwGGlIwW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAoaUaBRLAoaU
+jBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAoaUaBRLA4aUjAbQk9C+0LSUSwSGlIwJYXR0cmlidXRl
+lEsAhpSMGNCi0YPRgNC60LzQtdC90LjRgdGC0LDQvZRLAoaUjAVjbGFzc5RLAIaUdUr+////hpRo
+BksBdYwKYXR0cmlidXRlc5R9lCiMBtCT0L7QtJRLBIwU0JrRi9GA0LPRi9C30YHRgtCw0L2USwKM
+EtCa0LDQt9Cw0YXRgdGC0LDQvZRLAowW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAowY0KLRg9GA
+0LrQvNC10L3QuNGB0YLQsNC9lEsCjBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAnWMBW1ldGFzlH2U
+dWJhdS4=
+</properties>
+		<properties node_id="14" format="literal">{'autocommit': True, 'controlAreaVisible': True, 'd': 1, 'forecast_confint': 95, 'forecast_steps': 3, 'learner_name': 'ARIMA(1,1,0) Туркменистан', 'p': 1, 'q': 0, 'savedWidgetGeometry': None, '__version__': 1}</properties>
+		<properties node_id="15" format="pickle">gASVhwIAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lE6MC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UKIwVb3Jhbmdld2lkZ2V0LnNl
+dHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UjAZ2YWx1ZXOUfZQojAVhdHRyc5RdlF2UjBRPcmFuZ2Uu
+ZGF0YS52YXJpYWJsZZSMDW1ha2VfdmFyaWFibGWUk5RoEIwSQ29udGludW91c1ZhcmlhYmxllJOU
+TowY0KLRg9GA0LrQvNC10L3QuNGB0YLQsNC9lIeUUpR9lCiMBV9uYW1llGgVjA5fY29tcHV0ZV92
+YWx1ZZROjAt1bmtub3duX3N0cpSPlCiMAJROjAE/lIwBLpRHf/gAAAAAAACMAk5BlIwDbmFulIwB
+fpSQjA9zb3VyY2VfdmFyaWFibGWUTowGc3BhcnNllImMCmF0dHJpYnV0ZXOUfZSMD19tYXhfcm91
+bmRfZGlmZpRHPdt839nXvbuME19udW1iZXJfb2ZfZGVjaW1hbHOUSwSMD2FkanVzdF9kZWNpbWFs
+c5RLAYwLX2Zvcm1hdF9zdHKUjAQlLjRmlHViYWGMCGlzX2xvZ2l0lF2UiWGMCXBsb3RfdHlwZZRd
+lIwEbGluZZRhaANLAnVzYmgIKYGUfZRoC32UKGgNXZRdlGgSaBROjBTQmtGL0YDQs9GL0LfRgdGC
+0LDQvZSHlFKUfZQoaBloNmgaTmgbaBxoI05oJIloJX2UaCdHPdt839nXvbtoKEsEaClLAWgqjAQl
+LjRmlHViYWFoLF2UiWFoLl2UaDBhaANLAnVzYmV1Lg==
+</properties>
+		<properties node_id="16" format="pickle">gASVbQIAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNpZ25v
+cmVfbmV3X2ZlYXR1cmVzlImME3NhdmVkV2lkZ2V0R2VvbWV0cnmUTowSdXNlX2lucHV0X2ZlYXR1
+cmVzlImMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQu
+c2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojBFkb21haW5fcm9sZV9oaW50
+c5R9lCiMFNCa0YvRgNCz0YvQt9GB0YLQsNC9lEsChpSMCWF2YWlsYWJsZZRLAIaUjBLQmtCw0LfQ
+sNGF0YHRgtCw0L2USwKGlGgUSwGGlIwW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAoaUaBRLAoaU
+jBjQotGD0YDQutC80LXQvdC40YHRgtCw0L2USwKGlGgUSwOGlIwG0JPQvtC0lEsEhpSMCWF0dHJp
+YnV0ZZRLAIaUjBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAoaUjAVjbGFzc5RLAIaUdUr+////hpRo
+BksBdYwKYXR0cmlidXRlc5R9lCiMBtCT0L7QtJRLBIwU0JrRi9GA0LPRi9C30YHRgtCw0L2USwKM
+EtCa0LDQt9Cw0YXRgdGC0LDQvZRLAowW0KLQsNC00LbQuNC60LjRgdGC0LDQvZRLAowY0KLRg9GA
+0LrQvNC10L3QuNGB0YLQsNC9lEsCjBTQo9C30LHQtdC60LjRgdGC0LDQvZRLAnWMBW1ldGFzlH2U
+dWJhdS4=
+</properties>
+		<properties node_id="17" format="literal">{'autocommit': True, 'controlAreaVisible': True, 'd': 1, 'forecast_confint': 95, 'forecast_steps': 3, 'learner_name': 'ARIMA(1,1,0) Узбекистан', 'p': 1, 'q': 0, 'savedWidgetGeometry': None, '__version__': 1}</properties>
+		<properties node_id="18" format="pickle">gASVgwIAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lE6MC19fdmVyc2lvbl9flEsCjBBjb250ZXh0X3NldHRpbmdzlF2UKIwVb3Jhbmdld2lkZ2V0LnNl
+dHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UjAZ2YWx1ZXOUfZQojAVhdHRyc5RdlF2UjBRPcmFuZ2Uu
+ZGF0YS52YXJpYWJsZZSMDW1ha2VfdmFyaWFibGWUk5RoEIwSQ29udGludW91c1ZhcmlhYmxllJOU
+TowU0KPQt9Cx0LXQutC40YHRgtCw0L2Uh5RSlH2UKIwFX25hbWWUaBWMDl9jb21wdXRlX3ZhbHVl
+lE6MC3Vua25vd25fc3RylI+UKIwAlE6MAT+UjAEulEd/+AAAAAAAAIwCTkGUjANuYW6UjAF+lJCM
+D3NvdXJjZV92YXJpYWJsZZROjAZzcGFyc2WUiYwKYXR0cmlidXRlc5R9lIwPX21heF9yb3VuZF9k
+aWZmlEc923zf2de9u4wTX251bWJlcl9vZl9kZWNpbWFsc5RLBIwPYWRqdXN0X2RlY2ltYWxzlEsB
+jAtfZm9ybWF0X3N0cpSMBCUuNGaUdWJhYYwIaXNfbG9naXSUXZSJYYwJcGxvdF90eXBllF2UjARs
+aW5llGFoA0sCdXNiaAgpgZR9lGgLfZQoaA1dlF2UaBJoFE6MFNCa0YvRgNCz0YvQt9GB0YLQsNC9
+lIeUUpR9lChoGWg2aBpOaBtoHGgjTmgkiWglfZRoJ0c923zf2de9u2goSwRoKUsBaCqMBCUuNGaU
+dWJhYWgsXZSJYWguXZRoMGFoA0sCdXNiZXUu
+</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
